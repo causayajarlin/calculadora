@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Document</title>
+</head>
+<body>
+    <h2 id="titulo">Calculadora</h2>
+    <input type="text" id="pantalla">
+    <br><br>
+    <button onclick="agregar('1')" onmouseover="pasar(this)" onmouseout="salir(this)">1</button>
+    <button onclick="agregar('2')" onmouseover="pasar(this)" onmouseout="salir(this)">2</button>
+    <button onclick="agregar('3')" onmouseover="pasar(this)" onmouseout="salir(this)">3</button>
+    <br><br>
+    <button onclick="agregar('4')" onmouseover="pasar(this)" onmouseout="salir(this)">4</button>
+    <button onclick="agregar('5')" onmouseover="pasar(this)" onmouseout="salir(this)">5</button>
+    <button onclick="agregar('6')" onmouseover="pasar(this)" onmouseout="salir(this)">6</button>
+    <br><br>
+    <button onclick="agregar('7')" onmouseover="pasar(this)" onmouseout="salir(this)">7</button>
+    <button onclick="agregar('8')" onmouseover="pasar(this)" onmouseout="salir(this)">8</button>
+    <button onclick="agregar('9')" onmouseover="pasar(this)" onmouseout="salir(this)">9</button>
+    <br><br>
+    <button onclick="agregar('0')" onmouseover="pasar(this)" onmouseout="salir(this)">0</button>
+    <button onclick="agregar('+')">+</button>
+    <button onclick="agregar('-')">-</button>
+    <button onclick="agregar('')">*</button>
+    <button onclick="agregar('/')">/</button>
+    <br><br>
+    <button id="resultado">=</button>
+    <button onclick="borrar()">Borrar</button>
+    <script src="ejercicioCalculadora.js"></script>
+</body>
+</html>
